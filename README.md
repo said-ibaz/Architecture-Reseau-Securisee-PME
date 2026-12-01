@@ -2,7 +2,7 @@
 
 Simulation complète de l'infrastructure réseau d'une PME répartie sur deux sites géographiques (**Paris** et **Cergy**), réalisée sous Cisco Packet Tracer.
 
-![Topologie du réseau](main/topologie.png)
+![Topologie du réseau](topologie.png)
 
 ## Objectifs et fonctionnalités implémentées
 
